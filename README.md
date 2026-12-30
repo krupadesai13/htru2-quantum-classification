@@ -111,3 +111,24 @@ Both quantum and classical SVM models were evaluated on the same held-out test d
 - The experiments did not demonstrate a clear performance advantage for the quantum approach over the classical baseline.
 
 These findings highlight the importance of evaluating quantum machine learning approaches against strong classical baselines.
+
+
+## Conclusion
+
+This project investigated the application of quantum machine learning to pulsar candidate classification and compared its performance with a classical Support Vector Machine.
+
+The experimental results showed that both approaches achieved comparable classification performance on the HTRU2 dataset subset. Although the quantum model demonstrated competitive results, the classical SVM achieved slightly higher ROC-AUC and Average Precision scores.
+
+The findings did not establish a quantum advantage in classification performance. Instead, they highlight the potential of quantum kernel methods as an area for further investigation in machine learning applications involving astronomical data.
+
+## Limitations
+
+The experiments have several limitations:
+
+- **Reduced Dataset:** Model training and testing were performed using subsets of the original HTRU2 dataset rather than the complete dataset.
+- **Quantum Simulation:** The quantum circuit was executed using PennyLane's default.qubit simulator rather than physical quantum hardware.
+- **Computational Cost:** The computational runtime and scalability of the quantum and classical approaches were not systematically benchmarked.
+- **Feature Selection:** Only two features were selected for the quantum model, limiting the representation of the original dataset.
+- **Class Imbalance:** The dataset contains substantially fewer pulsar candidates than non-pulsar candidates, which presents challenges for classification.
+
+Further research could investigate larger datasets, alternative quantum feature maps, additional feature-selection strategies, and execution on quantum hardware.
