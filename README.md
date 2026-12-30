@@ -28,3 +28,35 @@ The primary objectives of this project are:
 3. To compare the classification performance of quantum and classical approaches using appropriate evaluation metrics.
 4. To investigate whether the quantum approach demonstrates any performance advantage over its classical counterpart.
 5. To examine the limitations and practical considerations of applying quantum machine learning to astronomical data classification.
+
+
+## Methodology
+
+The project follows a comparative experimental approach to evaluate quantum and classical machine learning models for binary pulsar candidate classification.
+
+### 1. Data Preparation
+- Loaded and examined the HTRU2 dataset.
+- Used stratified sampling to preserve the class distribution.
+- Split the data into training (80%) and testing (20%) sets.
+- Selected a reduced subset of 1,000 training samples and 500 testing samples for experimentation.
+
+### 2. Feature Selection and Preprocessing
+- Applied SelectKBest for feature selection.
+- Selected two features: Excess_Kurtosis_IP and Skewness_IP.
+- Scaled the selected features using MinMaxScaler.
+- For the quantum model, mapped the scaled feature values to the range [0, π].
+
+### 3. Quantum Model
+- Implemented a quantum fidelity-based kernel using PennyLane.
+- Used a two-qubit quantum circuit with rotation gates and entanglement operations.
+- Constructed a precomputed quantum kernel matrix.
+- Trained a Support Vector Classifier (SVC) using the quantum kernel.
+
+### 4. Classical Model
+- Implemented a classical Support Vector Machine using the Radial Basis Function (RBF) kernel.
+- Optimized model hyperparameters through cross-validation.
+
+### 5. Model Evaluation
+- Used stratified five-fold cross-validation for model evaluation and hyperparameter selection.
+- Evaluated the final models on the held-out test dataset.
+- Compared performance using accuracy, precision, recall, F1-score, ROC-AUC, and Average Precision (AP).
