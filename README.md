@@ -60,3 +60,21 @@ The project follows a comparative experimental approach to evaluate quantum and 
 - Used stratified five-fold cross-validation for model evaluation and hyperparameter selection.
 - Evaluated the final models on the held-out test dataset.
 - Compared performance using accuracy, precision, recall, F1-score, ROC-AUC, and Average Precision (AP).
+
+## Technologies and Libraries
+
+The project was developed using Python and the following libraries:
+
+- **Python 3.12** – Primary programming language.
+- **PennyLane** – Quantum circuit implementation and quantum fidelity kernel construction.
+- **Scikit-learn** – Machine learning models, feature selection, preprocessing, cross-validation, and performance evaluation.
+- **NumPy** – Numerical computations and array operations.
+- **SciPy** – Scientific computing.
+- **Pandas** – Dataset loading and manipulation.
+- **Matplotlib** – Data visualization.
+- **Seaborn** – Statistical data visualization.
+
+### Development Environment
+- macOS
+- Jupyter Notebook / Python environment
+- PennyLane default.qubit simulator
