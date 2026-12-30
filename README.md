@@ -132,3 +132,25 @@ The experiments have several limitations:
 - **Class Imbalance:** The dataset contains substantially fewer pulsar candidates than non-pulsar candidates, which presents challenges for classification.
 
 Further research could investigate larger datasets, alternative quantum feature maps, additional feature-selection strategies, and execution on quantum hardware.
+
+
+## Model Configuration
+
+### Quantum SVM
+- Quantum simulator: PennyLane default.qubit
+- Number of qubits: 2
+- Quantum gates: RY rotation gates and CNOT entanglement gate
+- Kernel: Quantum fidelity-based kernel
+- SVC kernel: Precomputed
+- Selected regularization parameter (C): 100
+
+### Classical SVM
+- Kernel: Radial Basis Function (RBF)
+- Selected regularization parameter (C): 100
+- Selected gamma: 0.01
+
+### Validation Strategy
+- Cross-validation: Stratified 5-fold
+- Shuffling: Enabled
+- Random state: 42
+- Hyperparameter selection: Cross-validation using Average Precision (AP)
