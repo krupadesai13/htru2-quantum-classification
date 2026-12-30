@@ -78,3 +78,36 @@ The project was developed using Python and the following libraries:
 - macOS
 - Jupyter Notebook / Python environment
 - PennyLane default.qubit simulator
+
+
+## Experimental Results
+
+Both quantum and classical SVM models were evaluated on the same held-out test dataset of 500 observations.
+
+### 1. Cross-Validation Results
+
+| Model | Mean Average Precision (AP) | Standard Deviation |
+|---|---:|---:|
+| Quantum SVM | 0.942548 | 0.044869 |
+| Classical SVM | 0.942697 | 0.044785 |
+
+### 2. Test Set Performance
+
+| Evaluation Metric | Quantum SVM | Classical SVM |
+|---|---:|---:|
+| Accuracy | 0.9760 | 0.9760 |
+| Precision | 0.8269 | 0.8269 |
+| Recall | 0.9348 | 0.9348 |
+| F1-score | 0.8776 | 0.8776 |
+| ROC-AUC | 0.9658 | 0.9689 |
+| Average Precision | 0.9222 | 0.9313 |
+
+### 3. Observations
+
+- Both models achieved an accuracy of 97.6% on the test dataset.
+- The quantum model achieved a recall of approximately 93.48% for pulsar candidates.
+- The classical SVM achieved slightly higher ROC-AUC and Average Precision scores.
+- Cross-validation results were very similar for both approaches.
+- The experiments did not demonstrate a clear performance advantage for the quantum approach over the classical baseline.
+
+These findings highlight the importance of evaluating quantum machine learning approaches against strong classical baselines.
